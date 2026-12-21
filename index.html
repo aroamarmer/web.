@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lugar del estudiante</title>
+    <link rel="stylesheet" type="text/css" href="estilo.css">
+    <script type="text/JavaScript" src="web.js"></script>
+</head>
+<body>
+    <h1>Bienvenido a tu zona de estudio</h1>
+    <h2>mejora tus estudios</h2>
+    <div id="apartado1">
+        <p>esta pagina fue diseñada para prosperar en la asignatura de <strong>ingles</strong>. en ella podras encontrar apuntes, ejercicios y recursos interactivos<em>presente, pasado y futuro</em></p>
+    </div>
+    <h3>Finalidad</h3>
+    <p>Aprender las estructuras gramatcales y publicar un proyecto al finalizar el curso</p>
+    <h2>Bloques de estudio</h2>
+    <ul>
+        <li>Gramatica</li>
+        <li>Vocabulario</li>
+        <li>Redación y lectura</li>
+    </ul>
+    hola, ¿cuál es tu bloque de estudio favorito?<br/>
+        <input type="text" size="20" name="cuadro1" value="" /><br/><br/>
+        <input type="button" value="Enviar Repuesta" name="btnEnviar" onclick="escribe()" />
+    <h2>pasos para estudiar</h2>
+    <ol>
+        <li>aprender las estructuras y palabras </li>
+        <li>realizar actividades y practicas</li>
+        <li>completar los text y el proyecto final para su evaluación</li>
+    </ol>
+    <h2>niveles</h2>
+    <div id="apartado2">
+     <dl>
+     <dt>A1-2,B1-2,C1-2</dt>
+     <dd>=basico, B=medio C=Avanzado></dd>
+     </dl>
+    </div>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="gramatica.html">Gramatica</a>
+        <a href="vocabulario.html">Vocabulario</a>
+    </nav>
+    <p><a href="#glosario">Ir al glosario de términos</a></p>
+    <h2>Recursos Multimedias</h2>
+    <input type="buttom" value="Hacer Clic Aquí" name="boton1" onclick="ejecutarMensaje()" />
+    <img src="C:\Users\aroa.marmer\Desktop\visualstudiocode_AroaMartínMerchán\istockphoto-1096826476-612x612.jpg" alt="Fotografía de ejemplo para el emcabezado del portal" width="400" height="200">
+    <h3>Audio de bienvenida</h3>
+    <audio controls>
+        <source src="" type="audio/mpeg">
+    </audio>
+    <h3>Video tutorial</h3>
+    <video controls width="400">
+        <source src="C:\Users\aroa.marmer\Desktop\visualstudiocode_AroaMartínMerchán\watermarked_preview.mp4" type="video/mp4">
+    </video>
+    <h2>Horario de Clases</h2>
+    <table border="1">
+     <caption>Horario Semanal - 2º Bachillerato</caption>
+         <thead>
+             <try>
+            <th>Hora</th>
+            <th>Lunes</th>
+            <th>Martes</th>
+            <th>Miercoles</th>
+            <th>Jueves</th>
+            <th>Viernes</th>
+             </try>
+         </thead>
+         <tbody>
+             <try>
+            <td>08:00 - 09:00</td>
+            <td>Gramatica</td>
+            <td>Vocabulario</td>
+            <td>Redaciones</td>
+            <td>orales</td>
+            <td>Gramatica</td>
+             </try>
+             <try>
+            <td>09:00 - 10:00</td>
+            <td colspan="2">Redaciones</td>
+            <td colspan="2">Vocabulario</td>
+            <td colspan="2">Gramatica</td>
+            <td colspan="2">orales</td>
+            <td colspan="2">Gramatica</td>
+             </try>
+         </tbody>
+     </table>
+     <h2>Formulario de Registro de usuario</h2>
+     <form action="#" method="POST">
+        <div>
+            <label for="nombre">Nombre Completo</label>
+            <input type="text" id="nombre" name="nombre_usuario">
+        </div>
+        <br> 
+        <div>
+            <label for="correo">Correo Electronico:</label>
+            <input type="email" id="correo" name="correo_usuario">
+        </div>
+        <br>
+        <div>
+            <label for="clave">Contraseña:</label>
+            <input type="password" id="clave" name="password_usuario">
+        </div>
+     <header>
+        <h1>Portal Estudiantil</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#apuntes">Apuntes</a></li>
+            </ul>
+        </nav>
+     </header>
+     <main>
+        <section id="inicio">
+            <h2>Bienvenidos</h2>
+            <p>Espacio de trabajo de ingles</p>
+        </section>
+     </main>
+     <footer>
+        <p>&copy; 2026 Portal Estudiantil</p>
+     </footer>
+    
+</body>
+
+</html>
